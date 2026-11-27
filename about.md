@@ -36,16 +36,16 @@ I'm a cybersecurity enthusiast from Poland.
 
 I also am:
 
-- starting a [write-up youtube channel](https://u.cyber-man.pl/vev9) to engrave the challs in my mind
 - working as a sr software engineer in gdańsk
 - actively participating in various [CTFs](https://ctftime.org/event/list/upcoming) as a member of [justCatTheFish](https://justcatthefish.team/) ctf team ([ctftime link](https://ctftime.org/team/33893))
-- part-time studying computer science masters at [gdańsk tech](https://pg.edu.pl/) university
-- a bachelor of science at [gdańsk tech](https://pg.edu.pl/) on data engineering
+- a master of science in computer science at [gdańsk tech](https://pg.edu.pl/)
+- a bachelor of science in data engineering at [gdańsk tech](https://pg.edu.pl/)
 - freelancing on fullstack development
 - loving golang <3
 
 I was:
 
+- starting a [write-up youtube channel](https://u.cyber-man.pl/vev9) to engrave the challs in my mind but too much is happening so no time. Maybe I'll come back to it
 - working on [`openctf`](https://github.com/tomek7667/openctf) which I hoped would become a ctftime successor
 - a member of polish representation in the [European Cybersecurity Challenge](https://ecsc.eu/past-editions) in which Poland got **3rd place 🥉** _(8-11 oct. 2024 in Turin, Italy)_
 - in a winning pair 🥇 of polish ctf **153plus1** _(2023)_
