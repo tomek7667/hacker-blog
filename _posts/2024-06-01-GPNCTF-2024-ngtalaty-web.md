@@ -1,6 +1,8 @@
 ---
 title: GPN CTF 2024 - never-gonna-tell-a-lie-and-type-you - web
 published: true
+redirect_from:
+  - /GPNCTF-2024-ngtalaty-web-copy
 category: web
 tags: [php, type-juggling]
 difficulty: easy
