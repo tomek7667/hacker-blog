@@ -4,6 +4,7 @@ author:
   name: "tomek7667"
   email: "contact@cyber-man.pl"
   url: "https://cyber-man.pl/"
+  twitter: _tomek7667
 
 url: "https://cyber-man.pl"
 baseurl: ""
@@ -20,6 +21,21 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+  - scope:
+      path: ""
+    values:
+      image: /assets/favicon.png
+
+# jekyll-seo-tag: structured data and social cards
+logo: /assets/favicon.png
+twitter:
+  username: _tomek7667
+  card: summary
+social:
+  name: tomek7667
+  links:
+    - https://github.com/tomek7667
+    - https://x.com/_tomek7667
 
 future: true
 plugins:
