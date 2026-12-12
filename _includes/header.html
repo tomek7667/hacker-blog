@@ -1,8 +1,10 @@
 <header>
   <div class="container">
+    {% if page.url == "/" %}<h1 class="site-title-heading">{% endif %}
     <a href="{{ "/" | relative_url }}" class="site-title internal-link">
       {{ site.owner | downcase }}
     </a>
+    {% if page.url == "/" %}</h1>{% endif %}
     <div class="header-links">
       <a href="{{ "/about" | relative_url }}" class="header-link internal-link" aria-label="About me">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

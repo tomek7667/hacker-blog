@@ -159,6 +159,15 @@ header .container {
 	text-shadow: 0 0 15px var(--accent-glow);
 }
 
+/* On the home page the site title is wrapped in an h1 without changing its look */
+.site-title-heading {
+	margin: 0;
+	font-size: inherit;
+	line-height: 1;
+	letter-spacing: normal;
+	text-shadow: none;
+}
+
 .site-title::before {
 	content: ">";
 	color: var(--secondary);
@@ -499,6 +508,12 @@ article {
 
 article h2:first-child {
 	margin-top: 0;
+}
+
+/* Post/page title is the page's h1; keep the size the old h2 title had */
+article h1.page-title {
+	margin-top: 0;
+	font-size: 1.6rem;
 }
 
 /* Post meta */
@@ -889,6 +904,9 @@ footer {
 	h2 {
 		font-size: 1.3rem;
 		word-break: break-word;
+	}
+	article h1.page-title {
+		font-size: 1.3rem;
 	}
 	h3 {
 		font-size: 1.15rem;
