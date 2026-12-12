@@ -576,6 +576,10 @@ article h1.page-title {
 	transition: all 0.2s;
 }
 
+a.tag {
+	text-decoration: none;
+}
+
 .tag:hover {
 	background: rgba(94, 234, 212, 0.2);
 	transform: translateY(-1px);
@@ -1056,6 +1060,18 @@ html {
 }
 
 /* Archive page */
+.archive-list h2 {
+	color: var(--secondary);
+	margin-top: 2em;
+	font-size: 1.3rem;
+	scroll-margin-top: 90px;
+}
+
+.tag-count {
+	color: var(--text-muted);
+	font-size: 0.85rem;
+}
+
 .archive-list h3 {
 	color: var(--secondary);
 	margin-top: 2em;

@@ -21,7 +21,7 @@ title: Archive
       {% if post.tags.size > 0 %}
       <div class="tags">
         {% for tag in post.tags limit:3 %}
-        <span class="tag">{{ tag }}</span>
+        <a href="{{ '/tags' | relative_url }}#{{ tag | slugify }}" class="tag internal-link">{{ tag }}</a>
         {% endfor %}
       </div>
       {% endif %}

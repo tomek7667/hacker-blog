@@ -1,0 +1,20 @@
+---
+layout: page
+title: Tags
+---
+
+<div class="archive-list">
+	{% assign tags = site.tags | sort %} {% for tag in tags %}
+	<h2 id="{{ tag[0] | slugify }}">{{ tag[0] }} <span class="tag-count">({{ tag[1].size }})</span></h2>
+	<ul style="list-style: none; padding: 0">
+		{% for post in tag[1] %}
+		<li class="archive-item">
+			<div class="archive-item-header">
+				<a href="{{ post.url | relative_url }}" class="internal-link">{{ post.title }}</a>
+				<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+			</div>
+		</li>
+		{% endfor %}
+	</ul>
+	{% endfor %}
+</div>
