@@ -609,6 +609,17 @@ article h1.page-title {
 }
 
 /* Post navigation */
+.related-posts {
+	margin-top: 40px;
+	padding-top: 30px;
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.related-posts h2 {
+	margin-top: 0;
+	font-size: 1.2rem;
+}
+
 .post-nav {
 	display: grid;
 	grid-template-columns: 1fr 1fr;

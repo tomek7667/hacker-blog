@@ -51,6 +51,20 @@ layout: default
 
 	{{ content }}
 
+	{% comment %} Related writeups: rank other posts by shared tags (2 points
+	each) and same category (1 point), show the top 3. Liquid cannot sort by a
+	computed value, so walk the scores from high to low. {% endcomment %}
+	{% assign related_shown = 0 %}
+	{% capture related_items %}{% for target in (1..12) reversed %}{% for post in site.posts %}{% if related_shown < 3 and post.url != page.url %}{% assign score = 0 %}{% for tag in post.tags %}{% if page.tags contains tag %}{% assign score = score | plus: 2 %}{% endif %}{% endfor %}{% if post.category and post.category == page.category %}{% assign score = score | plus: 1 %}{% endif %}{% if score == target %}{% assign related_shown = related_shown | plus: 1 %}
+			<li><a href="{{ post.url | relative_url }}" class="internal-link">{{ post.title }}</a></li>{% endif %}{% endif %}{% endfor %}{% endfor %}{% endcapture %}
+	{% if related_shown > 0 %}
+	<section class="related-posts">
+		<h2>Related writeups</h2>
+		<ul>{{ related_items }}
+		</ul>
+	</section>
+	{% endif %}
+
 	<nav class="post-nav">
 		{% if page.previous.url %}
 		<a href="{{ page.previous.url | relative_url }}" class="prev internal-link">
