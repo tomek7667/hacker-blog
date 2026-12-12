@@ -49,7 +49,9 @@ layout: default
 		{% endif %}
 	</div>
 
-	{{ content }}
+	{% comment %} Lazy-load writeup images: most sit below the fold, and
+	GitHub Pages allows no plugin to do this at build time. {% endcomment %}
+	{{ content | replace: '<img src=', '<img loading="lazy" decoding="async" src=' }}
 
 	{% comment %} Related writeups: rank other posts by shared tags (2 points
 	each) and same category (1 point), show the top 3. Liquid cannot sort by a
