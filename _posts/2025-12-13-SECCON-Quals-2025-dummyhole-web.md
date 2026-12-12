@@ -167,11 +167,11 @@ _(`&#9;` is the tab html character, but `&Tab;&lt;` should work too.)_
 
 After signing to the service, we are greeted with an upload image form with title and description options:
 
-![upload image form](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/upload-image.webp)
+![upload image form](/challs_media/web-dummyhole/upload-image.webp)
 
 After submitting, we are redirected to `/posts?id=<uuid>` and we can see our just uploaded post:
 
-![newly created post](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/newly-created-post.webp)
+![newly created post](/challs_media/web-dummyhole/newly-created-post.webp)
 
 Getting such quick recon out of the way, let's check the code to find ourselves the flag!
 
@@ -228,7 +228,7 @@ if (
 
 That's unusual, because when we try to look for some common media types in [mozilla's developer docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types), we can see, that a rather strict equality to `image/png` should be more suitable. That leads us to hunt if there are any mimetypes that starts with `image/png` but are a proper `json` instead. So actually [`piskel`](https://www.piskelapp.com/p/create/sprite/) file format is all json inside, and is associated with `image/png+json` mimetype! Let's try that:
 
-![upload json](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/upload-json.webp)
+![upload json](/challs_media/web-dummyhole/upload-json.webp)
 
 It worked! Our `{}` file is now stored on the server and available under the id `1e6baaa6-...`. Now that we control the `postData` in `post.html`, we can take a look, what kind of powers it gives us.
 
@@ -276,7 +276,7 @@ await context.setCookie({
 
 and the iframe that is not of the same origin can't access this cookie:
 
-![video showcasing how iframes of different origin don't share cookies](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/cookie-sharing-showcase.mp4)
+![video showcasing how iframes of different origin don't share cookies](/challs_media/web-dummyhole/cookie-sharing-showcase.mp4)
 
 So how can we obtain this seemingly unobtainable cookie? With the use of [CSRF!](https://portswigger.net/web-security/csrf) Ours can be found in the `POST /logout` action:
 
@@ -397,15 +397,15 @@ So to finally exploit the server, we'd need to setup our webhook server, create 
 
 You can do it easily in burp by firstly submitting a small legit PNG, removing the raw bytes from PNG header until the `---WebKitForm...`, pasting your json and adding at the end of the `Content-Type` the `+json`:
 
-![showcase of easy submit of malicious json](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/malicious-upload.webp)
+![showcase of easy submit of malicious json](/challs_media/web-dummyhole/malicious-upload.webp)
 
 After doing that, grab the `id` from the response in order to get to know your image url. You should have that request in your `Proxy -> HTTP History` tab, as you created an example post:
 
-![showcase of getting the image url](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/malicious-image-id.webp)
+![showcase of getting the image url](/challs_media/web-dummyhole/malicious-image-id.webp)
 
 And just to make sure, we can `GET /images/9931e2c0-bd76-472c-89b8-9f2f114b5838` to see that it truly returns our json:
 
-![showcase that the 'image' is actually our json payload](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/malicious-image.webp)
+![showcase that the 'image' is actually our json payload](/challs_media/web-dummyhole/malicious-image.webp)
 
 That's all we need, now we can just submit it to the bot with the path traversal vulnearability discovered earlier:
 
@@ -413,11 +413,11 @@ That's all we need, now we can just submit it to the bot with the path traversal
 ../../images/9931e2c0-bd76-472c-89b8-9f2f114b5838
 ```
 
-![showcase of bot submission](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/actual-bot-submission.webp)
+![showcase of bot submission](/challs_media/web-dummyhole/actual-bot-submission.webp)
 
 Now we can observe the logs of our payload serving webhook and after a while, the flag will pop up:
 
-![showcase of getting the actual flag](https://github.com/tomek7667/hacker-blog/raw/master/challs_media/web-dummyhole/actual-flag.webp)
+![showcase of getting the actual flag](/challs_media/web-dummyhole/actual-flag.webp)
 
 ```
 SECCON{why_c4nt_we_eat_the_d0nut_h0le}
