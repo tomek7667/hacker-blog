@@ -4,7 +4,7 @@ published: true
 category: misc
 tags: [ai, prompt-injection, llm]
 difficulty: medium
-seo_description: "DiceCTF 2025 Quals diceon challenge writeup. LLM prompt injection to bypass CODE_DETECTOR and smuggle flag between INNIE and OUTIE AI agents."
+description: "DiceCTF 2025 Quals diceon challenge writeup. LLM prompt injection to bypass CODE_DETECTOR and smuggle flag between INNIE and OUTIE AI agents."
 seo_keywords:
   - DiceCTF 2025
   - diceon writeup

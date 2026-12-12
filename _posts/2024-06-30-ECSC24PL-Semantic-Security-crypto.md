@@ -4,7 +4,7 @@ published: true
 category: crypto
 tags: [xor]
 difficulty: easy
-seo_description: "ECSC 2024 Polish Qualifications Semantic Security crypto challenge writeup. XOR keystream attack exploiting missing byte value 255 in random.randrange."
+description: "ECSC 2024 Polish Qualifications Semantic Security crypto challenge writeup. XOR keystream attack exploiting missing byte value 255 in random.randrange."
 seo_keywords:
   - ECSC 2024
   - Polish Qualifications

@@ -5,7 +5,8 @@ author:
   email: "contact@cyber-man.pl"
   url: "https://cyber-man.pl/"
 
-baseurl: /
+url: "https://cyber-man.pl"
+baseurl: ""
 
 source: .
 destination: ./_site

@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [xss, csrf, path-traversal]
 difficulty: medium
-seo_description: "SECCON CTF Quals 2025 dummyhole web challenge writeup. Path traversal, MIME type bypass with image/png+json, CSRF exploit, and credentialless iframe bypass to steal cookies."
+description: "SECCON CTF Quals 2025 dummyhole web challenge writeup. Path traversal, MIME type bypass with image/png+json, CSRF exploit, and credentialless iframe bypass to steal cookies."
 seo_keywords:
   - SECCON CTF 2025
   - SECCON Quals 2025

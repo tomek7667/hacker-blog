@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [xss, graphql, cache-poisoning]
 difficulty: hard
-seo_description: "PlaidCTF 2023 Subs web challenge writeup. GraphQL injection and Apollo client cache poisoning to achieve XSS via @client directive abuse."
+description: "PlaidCTF 2023 Subs web challenge writeup. GraphQL injection and Apollo client cache poisoning to achieve XSS via @client directive abuse."
 seo_keywords:
   - PlaidCTF 2023
   - Subs writeup

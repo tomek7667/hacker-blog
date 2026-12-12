@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [chrome-debugging]
 difficulty: medium
-seo_description: "GPN CTF 2024 inspect-element challenge writeup. Chrome remote debugging exploitation to access file:// protocol and read flag via DevTools."
+description: "GPN CTF 2024 inspect-element challenge writeup. Chrome remote debugging exploitation to access file:// protocol and read flag via DevTools."
 seo_keywords:
   - GPN CTF 2024
   - inspect-element writeup

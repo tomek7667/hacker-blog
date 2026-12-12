@@ -4,7 +4,7 @@ published: true
 category: blockchain
 tags: [defi, uniswap, yul]
 difficulty: medium
-seo_description: "SekaiCTF 2025 Meme Launcher blockchain challenge writeup. Exploiting Yul swap function to drain VC treasury via presale and Uniswap V2 arbitrage."
+description: "SekaiCTF 2025 Meme Launcher blockchain challenge writeup. Exploiting Yul swap function to drain VC treasury via presale and Uniswap V2 arbitrage."
 seo_keywords:
   - SekaiCTF 2025
   - Meme Launcher writeup

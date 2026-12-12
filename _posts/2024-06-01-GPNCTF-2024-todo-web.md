@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [xss, csp-bypass]
 difficulty: easy
-seo_description: "GPN CTF 2024 todo challenge writeup. CSP bypass using window.open to navigate to script.js containing the flag in a comment."
+description: "GPN CTF 2024 todo challenge writeup. CSP bypass using window.open to navigate to script.js containing the flag in a comment."
 seo_keywords:
   - GPN CTF 2024
   - todo writeup

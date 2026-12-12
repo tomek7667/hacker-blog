@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [php, type-juggling]
 difficulty: easy
-seo_description: "GPN CTF 2024 never-gonna-tell-a-lie-and-type-you challenge writeup. PHP type juggling with Infinity comparison bypass to achieve command execution."
+description: "GPN CTF 2024 never-gonna-tell-a-lie-and-type-you challenge writeup. PHP type juggling with Infinity comparison bypass to achieve command execution."
 seo_keywords:
   - GPN CTF 2024
   - PHP type juggling

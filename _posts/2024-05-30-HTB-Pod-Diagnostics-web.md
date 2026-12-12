@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [xss, cache-poisoning, ssrf, puppeteer]
 difficulty: hard
-seo_description: "HackTheBox Pod Diagnostics web challenge writeup. Nginx cache poisoning to XSS, then SSRF via Puppeteer PDF generation to read local files."
+description: "HackTheBox Pod Diagnostics web challenge writeup. Nginx cache poisoning to XSS, then SSRF via Puppeteer PDF generation to read local files."
 seo_keywords:
   - HackTheBox
   - HTB Pod Diagnostics

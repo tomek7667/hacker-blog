@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [authentication-bypass, php, jwt]
 difficulty: easy
-seo_description: "HackTheBox Insomnia web challenge writeup. PHP authentication bypass by exploiting getWhere with duplicate JSON keys to login as administrator."
+description: "HackTheBox Insomnia web challenge writeup. PHP authentication bypass by exploiting getWhere with duplicate JSON keys to login as administrator."
 seo_keywords:
   - HackTheBox
   - HTB Insomnia

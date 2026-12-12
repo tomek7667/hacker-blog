@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [rce, nodejs]
 difficulty: easy
-seo_description: "HackTheBox JSCalc web challenge writeup. Server-side JavaScript eval injection leading to RCE and flag file read via Node.js fs module."
+description: "HackTheBox JSCalc web challenge writeup. Server-side JavaScript eval injection leading to RCE and flag file read via Node.js fs module."
 seo_keywords:
   - HackTheBox
   - HTB JSCalc

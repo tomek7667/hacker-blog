@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [xss, rce, keras, vue]
 difficulty: hard
-seo_description: "HackTheBox Why Lambda web challenge writeup. XSS via Vue v-html to trigger malicious Keras model upload achieving RCE through Lambda layer."
+description: "HackTheBox Why Lambda web challenge writeup. XSS via Vue v-html to trigger malicious Keras model upload achieving RCE through Lambda layer."
 seo_keywords:
   - HackTheBox
   - HTB Why Lambda

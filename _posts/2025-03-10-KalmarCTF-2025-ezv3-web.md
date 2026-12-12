@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [ssti, caddy]
 difficulty: easy
-seo_description: "KalmarCTF 2025 Ez flag v3 challenge writeup. Caddy server template injection via httpInclude to leak environment variable FLAG using env directive."
+description: "KalmarCTF 2025 Ez flag v3 challenge writeup. Caddy server template injection via httpInclude to leak environment variable FLAG using env directive."
 seo_keywords:
   - KalmarCTF 2025
   - Ez flag v3 writeup

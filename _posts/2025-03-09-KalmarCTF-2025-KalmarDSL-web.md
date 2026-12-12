@@ -4,7 +4,7 @@ published: true
 category: web
 tags: [rce, structurizr]
 difficulty: medium
-seo_description: "KalmarCTF 2025 KalmarDSL challenge writeup. Unauthenticated RCE in Structurizr via workspace extends URL bypassing restricted mode to execute Ruby script."
+description: "KalmarCTF 2025 KalmarDSL challenge writeup. Unauthenticated RCE in Structurizr via workspace extends URL bypassing restricted mode to execute Ruby script."
 seo_keywords:
   - KalmarCTF 2025
   - KalmarDSL writeup
